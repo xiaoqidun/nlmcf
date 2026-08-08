@@ -11,7 +11,8 @@ Z80 Ultra（NebulaAIOS2.0.26MR_NX741J）
 
 # 构建说明
 ```batch
-set "JAVA_HOME=C:\Program Files\Android\Android Studio\jbr"
+set "JAVA_HOME=%ProgramFiles%\Android\Android Studio\jbr"
+set "ANDROID_HOME=%LOCALAPPDATA%\Android\Sdk"
 gradlew.bat clean lintRelease assembleRelease
 ```
 
