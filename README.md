@@ -24,4 +24,4 @@ gradlew.bat clean lintRelease assembleRelease
 5. 模块会同步`Carousel`与`Hierarchy`两份缓存，在设置变化后刷新相关可见性，并在锁屏媒体的最终显示路径再次读取当前用户的真实设置。只在锁屏、锁定通知栏或息屏状态下阻止显示，不影响解锁后的`QS`媒体。
 
 # 授权协议
-本项目使用 [Apache License 2.0](https://github.com/xiaoqidun/nlmcf/blob/main/LICENSE) 授权协议
+本项目基于 [Apache License 2.0](https://github.com/xiaoqidun/nlmcf/blob/main/LICENSE) 协议开源，版权与署名声明详见 [NOTICE](https://github.com/xiaoqidun/nlmcf/blob/main/NOTICE) 文件
